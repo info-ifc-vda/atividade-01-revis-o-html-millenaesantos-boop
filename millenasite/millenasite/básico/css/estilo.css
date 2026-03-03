@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* HEADER */
+.site-header {
+  background: linear-gradient(to right, #2037b6, #8597fc);
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.fonte-titulo {
+  font-size: 40px;
+  margin: 0;
+}
+
+.subtitulo {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.container {
+  width: 85%;
+  margin: 0 auto;
+}
+
+/* MAIN */
+.site-main {
+  padding: 40px 0;
+}
+
+/* DESTAQUE DO LIVRO */
+.livro-destaque {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.livro-imagem img {
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.livro-info h2 {
+  margin-top: 0;
+  color: #394adb;
+}
+
+.livro-info ul {
+  padding-left: 20px;
+}
+
+/* OUTRA SEÇÃO */
+.secao {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+.site-footer {
+  background-color: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* SEÇÃO ATORES */
+.atores {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+
+}
+
+.ator {
+  text-align: center;
+}
+
+.ator img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+.secao h2 {
+  color: #394adb;
+}
+
+.ator img:hover {
+  transform: scale(1.05);
+}
+
+.ator p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #000000;
+}
+
